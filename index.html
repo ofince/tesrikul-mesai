@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teşrîkü'l Mesâi</title>
+<meta name="theme-color" content="#06291C">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bg:#06291C; --card:#0F3A29; --line:#2E6049; --text:#F6EFD9; --muted:#B8C9BC; --gold:#D9B45A; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(circle at 50% 0%, #0F3A29 0%, var(--bg) 60%); color:var(--text);
+         font:17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; min-height:100vh; }
+  main { max-width:520px; margin:0 auto; padding:28px 18px 48px; }
+  .logo { display:block; width:170px; height:170px; margin:8px auto 6px; object-fit:contain; }
+  h1 { text-align:center; font-size:24px; margin:0 0 4px; color:var(--gold); letter-spacing:.5px; }
+  .sub { text-align:center; color:var(--muted); margin:0 0 26px; font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; margin-bottom:16px; }
+  .card.you { border-color:var(--gold); box-shadow:0 0 0 1px var(--gold) inset; }
+  .tag { display:none; font-size:12px; font-weight:700; color:var(--bg); background:var(--gold); border-radius:99px; padding:2px 10px; margin-left:8px; vertical-align:middle; }
+  .card.you .tag { display:inline-block; }
+  h2 { margin:0 0 12px; font-size:20px; }
+  .btn { display:block; text-align:center; background:var(--gold); color:var(--bg); font-weight:700; text-decoration:none;
+         border-radius:14px; padding:15px; font-size:18px; margin:4px 0 14px; }
+  .btn.alt { background:transparent; color:var(--gold); border:2px solid var(--gold); }
+  ol { margin:0; padding-left:22px; color:var(--muted); font-size:15px; }
+  li { margin-bottom:6px; }
+  b { color:var(--text); }
+  .note { color:var(--muted); font-size:13px; text-align:center; margin-top:22px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="Teşrîkü'l Mesâi">
+  <h1>Teşrîkü'l Mesâi</h1>
+  <p class="sub">Grup üyeleri için uygulama</p>
+
+  <section class="card" id="android">
+    <h2>🤖 Android<span class="tag">Sizin telefonunuz</span></h2>
+    <a class="btn" href="indir/tesrikul-mesai.apk" download>Uygulamayı indir</a>
+    <ol>
+      <li>İndirme bitince bildirimden ya da <b>Dosyalar → İndirilenler</b>'den <b>tesrikul-mesai.apk</b>'ya dokunun.</li>
+      <li>"Bilinmeyen uygulamalar" uyarısı çıkarsa <b>Ayarlar</b> → bu tarayıcı için <b>İzin ver</b> deyip geri dönün.</li>
+      <li><b>Yükle</b> deyin. Play Koruma uyarı verirse <b>Yine de yükle</b>'yi seçin.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="iphone">
+    <h2>🍎 iPhone<span class="tag">Sizin telefonunuz</span></h2>
+    <a class="btn alt" href="app/">Uygulamayı aç</a>
+    <ol>
+      <li>Bu sayfayı <b>Safari</b> ile açın.</li>
+      <li>Yukarıdaki düğmeye dokunun, uygulama açılınca alttaki <b>Paylaş</b> (kare ve ok) simgesine basın.</li>
+      <li><b>Ana Ekrana Ekle</b> → <b>Ekle</b> deyin. Artık ana ekrandaki simgeden açabilirsiniz.</li>
+    </ol>
+  </section>
+
+  <p class="note">Giriş bilgilerinizi grup yöneticisinden alırsınız. İlk girişte şifrenizi değiştirmeniz istenir.</p>
+</main>
+<script>
+  var ua = navigator.userAgent;
+  var id = /android/i.test(ua) ? 'android' : (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'iphone' : null;
+  if (id) { var el = document.getElementById(id); el.classList.add('you'); el.parentNode.insertBefore(el, document.getElementById('android')); }
+</script>
+</body>
+</html>
