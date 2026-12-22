@@ -57,12 +57,20 @@
     </ol>
   </section>
 
+  <button class="btn alt" id="share" type="button" style="width:100%;font:inherit;font-weight:700;cursor:pointer">🔗 Bağlantıyı paylaş</button>
+
   <p class="note">Giriş bilgilerinizi grup yöneticisinden alırsınız. İlk girişte şifrenizi değiştirmeniz istenir.</p>
 </main>
 <script>
   var ua = navigator.userAgent;
   var id = /android/i.test(ua) ? 'android' : (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'iphone' : null;
   if (id) { var el = document.getElementById(id); el.classList.add('you'); el.parentNode.insertBefore(el, document.getElementById('android')); }
+  var URL_ = 'https://ofince.github.io/tesrikul-mesai/';
+  document.getElementById('share').onclick = function () {
+    var b = this;
+    if (navigator.share) { navigator.share({ title: "Teşrîkü'l Mesâi", text: "Teşrîkü'l Mesâi uygulaması:", url: URL_ }).catch(function(){}); return; }
+    navigator.clipboard.writeText(URL_).then(function () { b.textContent = '✅ Bağlantı kopyalandı'; setTimeout(function(){ b.textContent = '🔗 Bağlantıyı paylaş'; }, 2000); });
+  };
 </script>
 </body>
 </html>
