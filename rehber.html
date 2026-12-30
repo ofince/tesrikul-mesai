@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teşrîkü'l Mesâi · Kullanım rehberi</title>
+<meta name="theme-color" content="#06291C">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bg:#06291C; --card:#0F3A29; --line:#2E6049; --text:#F6EFD9; --muted:#B8C9BC; --gold:#D9B45A; --soft:#164A35; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(circle at 50% 0%, #0F3A29 0%, var(--bg) 60%); color:var(--text);
+         font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:24px 18px 56px; }
+  .logo { display:block; width:120px; height:120px; margin:4px auto 4px; object-fit:contain; }
+  h1 { text-align:center; font-size:24px; margin:0; color:var(--gold); }
+  .sub { text-align:center; color:var(--muted); margin:4px 0 22px; font-size:15px; }
+  .toc { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 18px; margin-bottom:22px; }
+  .toc b { color:var(--gold); font-size:13px; letter-spacing:.6px; }
+  .toc ol { margin:8px 0 0; padding-left:22px; }
+  .toc a { color:var(--text); text-decoration:none; }
+  .toc li { margin:3px 0; }
+  section { position:relative; background:var(--card); border:1.5px solid var(--gold); border-radius:18px; padding:20px 18px; margin-bottom:20px; }
+  section::before { content:""; position:absolute; inset:5px; border:1px solid rgba(217,180,90,.35); border-radius:13px; pointer-events:none; }
+  .step { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:50%;
+          background:var(--gold); color:var(--bg); font-weight:800; font-size:15px; margin-right:10px; flex:none; }
+  h2 { display:flex; align-items:center; margin:0 0 10px; font-size:20px; }
+  p { margin:0 0 10px; color:var(--muted); }
+  p b, li b { color:var(--text); }
+  ul, ol { margin:0 0 10px; padding-left:22px; color:var(--muted); }
+  li { margin-bottom:6px; }
+  .shot { display:block; width:72%; max-width:300px; margin:14px auto 4px; border-radius:22px; border:2px solid var(--line);
+          box-shadow:0 10px 30px rgba(0,0,0,.45); }
+  .cap { text-align:center; font-size:13px; color:var(--muted); margin:0 0 4px; }
+  .tip { background:var(--soft); border-left:3px solid var(--gold); border-radius:10px; padding:10px 12px; font-size:15px; color:var(--text); margin:10px 0 4px; }
+  .lock { background:var(--soft); border-radius:10px; padding:10px 12px; font-size:15px; margin:10px 0 4px; }
+  .btn { display:block; text-align:center; background:var(--gold); color:var(--bg); font-weight:700; text-decoration:none;
+         border-radius:14px; padding:14px; font-size:17px; margin:8px 0; }
+  .btn.alt { background:transparent; color:var(--gold); border:2px solid var(--gold); }
+  details { border-top:1px solid var(--line); padding:10px 0; }
+  details:first-of-type { border-top:0; }
+  summary { cursor:pointer; font-weight:600; color:var(--text); }
+  details p { margin:8px 0 0; }
+  .tabs { display:grid; grid-template-columns:auto 1fr; gap:6px 12px; margin:6px 0 10px; color:var(--muted); font-size:15px; }
+  .tabs b { color:var(--gold); }
+  .note { color:var(--muted); font-size:13px; text-align:center; margin-top:18px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="Teşrîkü'l Mesâi">
+  <h1>Kullanım rehberi</h1>
+  <p class="sub">Teşrîkü'l Mesâi uygulamasını ilk kez kullananlar için adım adım</p>
+
+  <nav class="toc">
+    <b>İÇİNDEKİLER</b>
+    <ol>
+      <li><a href="#tanitim">Uygulama nedir?</a></li>
+      <li><a href="#kurulum">Telefona kurulum</a></li>
+      <li><a href="#giris">İlk giriş</a></li>
+      <li><a href="#sifre">Kendi şifrenizi belirleme</a></li>
+      <li><a href="#sekmeler">Alt menüdeki sekmeler</a></li>
+      <li><a href="#gizlilik">Kim neyi görür?</a></li>
+      <li><a href="#guncelleme">Güncellemeler</a></li>
+      <li><a href="#sss">Sık sorulanlar</a></li>
+    </ol>
+  </nav>
+
+  <section id="tanitim">
+    <h2><span class="step">1</span>Uygulama nedir?</h2>
+    <p><b>Teşrîkü'l Mesâi</b>, arkadaşlardan oluşan yardım grubumuzun kendi uygulamasıdır. Herkese açık değildir; yalnızca yöneticinin eklediği üyeler girebilir. Reklam yoktur.</p>
+    <ul>
+      <li>Grubun yaptığı <b>faaliyetleri</b> yazı, fotoğraf ve videolarla takip edersiniz.</li>
+      <li><b>Kendi yaptığınız yardımları</b> ve aylık-yıllık toplamlarınızı görürsünüz.</li>
+      <li>Grubun <b>kategorilere göre toplamlarını</b> ve <b>yıl özetini</b> görürsünüz.</li>
+    </ul>
+    <div class="tip">Yardım kayıtlarını yönetici girer. Siz bir şey girmek zorunda değilsiniz; sadece açıp bakmanız yeterli.</div>
+  </section>
+
+  <section id="kurulum">
+    <h2><span class="step">2</span>Telefona kurulum</h2>
+    <p><b>Android telefonlarda</b> uygulama dosyası indirilip kurulur:</p>
+    <ol>
+      <li>Aşağıdaki <b>Kurulum sayfası</b> düğmesine dokunun, <b>Uygulamayı indir</b> deyin.</li>
+      <li>İnen dosyaya dokunun. "Bilinmeyen uygulamalar" uyarısı çıkarsa <b>Ayarlar → İzin ver</b> deyip geri dönün.</li>
+      <li><b>Yükle</b> deyin. Play Koruma ya da antivirüs uyarı verirse <b>Yine de yükle</b> / <b>İptal</b> seçin; uygulama mağaza dışından kurulduğu için tanınmıyor, zararlı değildir.</li>
+    </ol>
+    <p><b>iPhone'larda</b> uygulama Safari üzerinden çalışır:</p>
+    <ol>
+      <li>Kurulum sayfasını <b>Safari</b> ile açıp <b>Uygulamayı aç</b>'a dokunun.</li>
+      <li>Alttaki <b>Paylaş</b> (kare ve yukarı ok) simgesine basın.</li>
+      <li><b>Ana Ekrana Ekle → Ekle</b> deyin. Artık ana ekrandaki simgeden açılır.</li>
+    </ol>
+    <a class="btn" href="./">Kurulum sayfası</a>
+  </section>
+
+  <section id="giris">
+    <h2><span class="step">3</span>İlk giriş</h2>
+    <p>Yönetici size bir <b>kullanıcı adı</b> (ör. <b>ahmet.yilmaz</b>) ve <b>geçici şifre</b> gönderir. Uygulamayı açıp bunları yazın ve <b>Giriş yap</b>'a dokunun.</p>
+    <img class="shot" src="rehber/1-giris.jpg" alt="Giriş ekranı" loading="lazy">
+    <p class="cap">Giriş ekranı</p>
+    <div class="tip">Şifre alanının sağındaki <b>göz simgesine</b> dokunursanız yazdığınız şifreyi açık görürsünüz. Doğru yazıp yazmadığınızı böyle kontrol edebilirsiniz.</div>
+  </section>
+
+  <section id="sifre">
+    <h2><span class="step">4</span>Kendi şifrenizi belirleme</h2>
+    <p>İlk girişte uygulama sizden <b>kendi şifrenizi</b> belirlemenizi ister. Geçici şifre bundan sonra çalışmaz.</p>
+    <ul>
+      <li>Şifre en az <b>8 karakter</b> olmalı.</li>
+      <li>Aynı şifreyi iki kutuya da yazıp <b>Şifreyi kaydet</b>'e dokunun.</li>
+      <li>Şifrenizi kimseyle paylaşmayın; bir yere not edin.</li>
+    </ul>
+    <img class="shot" src="rehber/2-sifre.jpg" alt="Şifre belirleme ekranı" loading="lazy">
+    <p class="cap">Şifre belirleme ekranı (göz simgesiyle şifre açık gösteriliyor)</p>
+  </section>
+
+  <section id="sekmeler">
+    <h2><span class="step">5</span>Alt menüdeki sekmeler</h2>
+    <p>Giriş yaptıktan sonra ekranın altında beş sekme vardır:</p>
+    <div class="tabs">
+      <b>Faaliyetler</b><span>Grubun yaptığı çalışmalar, en yeniden eskiye. Birine dokunursanız tamamını, fotoğraf ve videolarıyla açarsınız.</span>
+      <b>Yardımlarım</b><span>Sizin yaptığınız yardımlar, toplamlarınız ve önceki aya göre artış/azalış.</span>
+      <b>Kategoriler</b><span>Grubun her kategorideki toplamı ve sizin katkınız. Yıl seçerek bakabilirsiniz.</span>
+      <b>Yıl Özeti</b><span>Grubun yıllık toplamı, aylık grafik ve karşılaştırmalar; en altta yalnızca sizin göreceğiniz kişisel istatistikler.</span>
+      <b>Profil</b><span>Şifre değiştirme, uygulama hakkında bilgi ve çıkış.</span>
+    </div>
+    <img class="shot" src="rehber/3-faaliyetler.jpg" alt="Faaliyetler" loading="lazy">
+    <p class="cap">Faaliyetler</p>
+    <img class="shot" src="rehber/4-yardimlarim.jpg" alt="Yardımlarım" loading="lazy">
+    <p class="cap">Yardımlarım (yalnızca siz görürsünüz)</p>
+    <img class="shot" src="rehber/5-kategoriler.jpg" alt="Kategoriler" loading="lazy">
+    <p class="cap">Kategoriler</p>
+    <img class="shot" src="rehber/6-ozet.jpg" alt="Yıl Özeti" loading="lazy">
+    <p class="cap">Yıl Özeti</p>
+    <img class="shot" src="rehber/7-profil.jpg" alt="Profil" loading="lazy">
+    <p class="cap">Profil</p>
+    <div class="tip">Sayfayı yenilemek için ekranı <b>aşağı doğru çekip bırakın</b>.</div>
+    <p class="cap">Ekran görüntülerindeki isimler ve tutarlar örnektir.</p>
+  </section>
+
+  <section id="gizlilik">
+    <h2><span class="step">6</span>Kim neyi görür?</h2>
+    <ul>
+      <li><b>Kendi yardımlarınızı</b> yalnızca siz ve yönetici görür. Diğer üyeler görmez.</li>
+      <li><b>Grup toplamları</b> herkese açıktır; ama kimin ne kadar verdiği görünmez.</li>
+      <li><b>Kişisel artış/azalış yüzdelerinizi</b> yalnızca siz görürsünüz.</li>
+      <li><b>Faaliyetleri</b> tüm üyeler görür.</li>
+      <li>Yardım <b>dekontları</b> normalde kimseye görünmez. İsterseniz yönetici size özel açabilir; o zaman Profil'de "Size açılan dekontlar" satırı belirir.</li>
+    </ul>
+  </section>
+
+  <section id="guncelleme">
+    <h2><span class="step">7</span>Güncellemeler</h2>
+    <p>Yeni bir sürüm çıktığında uygulamayı açınca üstte <b>"Yeni sürüm hazır"</b> uyarısı görürsünüz.</p>
+    <ul>
+      <li><b>Android:</b> Uyarıya dokunun, yeni sürüm iner; inen dosyaya dokunup <b>Güncelle</b> deyin. Bilgileriniz silinmez.</li>
+      <li><b>iPhone:</b> Uyarıya dokunun, sayfa yenilenir ve yeni sürüm açılır.</li>
+    </ul>
+  </section>
+
+  <section id="sss">
+    <h2><span class="step">8</span>Sık sorulanlar</h2>
+    <details><summary>Şifremi unuttum, ne yapmalıyım?</summary>
+      <p>Yöneticiye yazın; size yeni bir geçici şifre verir. Girişte yine kendi şifrenizi belirlersiniz.</p></details>
+    <details><summary>"Kullanıcı adı veya şifre hatalı" diyor.</summary>
+      <p>Kullanıcı adını küçük harfle ve arada nokta ile yazın (ör. ahmet.yilmaz). Şifreyi göz simgesiyle açıp kontrol edin. Olmazsa yöneticiye yazın.</p></details>
+    <details><summary>Bir yardımım listede görünmüyor.</summary>
+      <p>Yardımları yönetici girer; henüz girilmemiş olabilir. Ekranı aşağı çekip yenileyin, yine yoksa yöneticiye haber verin.</p></details>
+    <details><summary>Yazarken klavye yazdığım yeri kapatıyor.</summary>
+      <p>Uygulamanın son sürümünü kurun; yazdığınız alan otomatik olarak klavyenin üstüne kayar.</p></details>
+    <details><summary>Telefonumu değiştirdim.</summary>
+      <p>Yeni telefona uygulamayı kurup aynı kullanıcı adı ve şifreyle girin; tüm bilgileriniz gelir.</p></details>
+    <details><summary>Hesabımı silmek istiyorum.</summary>
+      <p>Profil → <b>Hesabımı sil</b>. Hesabınız silinir; yaptığınız yardımlar adınız olmadan grup toplamlarında kalır.</p></details>
+  </section>
+
+  <a class="btn alt" href="app/">Uygulamayı aç</a>
+  <p class="note">Sorularınız için grup yöneticisine yazabilirsiniz.</p>
+</main>
+</body>
+</html>
